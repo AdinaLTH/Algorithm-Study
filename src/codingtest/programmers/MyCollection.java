@@ -4,6 +4,8 @@ public interface MyCollection<E> extends Iterable<E> {
 
     int size();
 
+    boolean isEmpty();
+
     void clear();
 
     boolean contains(E element);
